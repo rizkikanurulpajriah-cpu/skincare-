@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emina Cosmetics | Born to be Loved</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Pacifico&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">emina</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" id="cartIcon">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-left">
+                <h1>Born to be <span class="highlight">Loved</span></h1>
+                <p>Temukan keceriaan dalam setiap sentuhan Emina. Kulit sehat, glowing, dan cerah untuk kamu yang aktif
+                    dan seru!</p>
+                <a href="#products" class="btn btn-primary">Belanja Sekarang</a>
+            </div>
+            <div class="hero-right">
+                <img src="hero-banner.png" alt="Emina Products Banner">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container feature-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-star"></i>
+                <h3>Teen Friendly</h3>
+                <p>Formula ringan aman untuk kulit remaja.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Halal & BPOM</h3>
+                <p>Terjamin aman dan berkualitas.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Natural Ingredients</h3>
+                <p>Kandungan alami yang menutrisi kulit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section id="products" class="products section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pilihan Favoritmu</h2>
+                <p>Dapatkan kulit glowing dengan rangkaian produk terbaik kami.</p>
+            </div>
+
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Products rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Banner -->
+    <section id="contact" class="newsletter section-padding">
+        <div class="container newsletter-box">
+            <h2>Join the Fun!</h2>
+            <p>Dapatkan info promo spesial dan tips kecantikan kece dari Emina.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Masukkan email kamu...">
+                <button type="submit" class="btn btn-white">Kirim</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo footer-logo">emina</a>
+                <p>Sahabat terbaik kulit remajamu. Ceria, seru, dan penuh warna!</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Eksplorasi</h4>
+                <a href="#home">Home</a>
+                <a href="#products">Produk</a>
+                <a href="#about">Tentang</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p><i class="fa-solid fa-envelope"></i> hello@eminacosmetics.com</p>
+                <p><i class="fa-solid fa-phone"></i> +62 812 3456 7890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Emina Cosmetics Replica. Created for Educational Purpose.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Keranjang Belanja</h3>
+                <button id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart Items rendered JS -->
+                <p class="empty-cart-msg">Keranjangmu masih kosong nih, yuk belanja!</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">Rp 0</span>
+                </div>
+                <button class="btn btn-primary btn-block" onclick="alert('Checkout fitur demo!')">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
